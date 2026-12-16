@@ -1,3 +1,10 @@
+# QueenBee – Groupe YAYA-JEMAL-FIRAS-MED
+
+## J1-01 · Environnement opérationnel
+
+![Vérification réussie](docs/captures/verification_reussie.png)
+
+
 # QueenBee – Environnement MongoDB & Redis
 
 Environnement Docker utilisé dans le cadre de la formation **MongoDB et Redis – Projet QueenBee**, Mastère 1 Développement – ITIS Évry.
