@@ -1,0 +1,29 @@
+{
+  "description": "Valeurs de reference QueenBee : bornes de validation et climat des sites",
+  "consulte_le": "2026-12-17",
+  "validation": {
+    "temperature": {
+      "min": 10, "max": 50, "unite": "C",
+      "justification": "Temperature interne de la ruche : jamais sous le minimum exterieur (~12 C a Kolda) ni au-dessus du maximum exterieur (~42 C) plus une marge"
+    },
+    "humidite": {
+      "min": 0, "max": 100, "unite": "%",
+      "justification": "Humidite relative : physiquement comprise entre 0 et 100 %"
+    },
+    "poids_kg": {
+      "min_exclu": 0, "max": 150, "unite": "kg",
+      "justification": "Poids nul ou negatif = panne capteur ; au-dela de la capacite d'une balance de ruche (> 100 kg)"
+    }
+  },
+  "colonie_saine": {
+    "temperature": { "min": 34, "max": 36, "source": "Li et al. 2016, PLOS One, doi:10.1371/journal.pone.0148740" },
+    "humidite": { "min": 50, "max": 60, "source": "Human 2006, Universite de Pretoria, repository.up.ac.za/handle/2263/28357" },
+    "poids_kg": { "min": 15, "max": 60, "source": "CARI, abeilles & cie n.141 (ruches de 41 a 58 kg)" }
+  },
+  "climat_decembre": {
+    "Dakar":   { "pays": "SN", "t_min": 24, "t_max": 28, "humidite": 57, "source": "ou-et-quand.net ; meteohorizon.com" },
+    "Kolda":   { "pays": "SN", "t_min": 15, "t_max": 34, "humidite": 35, "source": "weatherspark.com (Kolda) ; humidite : saison seche, valeur approchee" },
+    "Abidjan": { "pays": "CI", "t_min": 26, "t_max": 30, "humidite": 76, "source": "weatherapi.com ; easeweather.com" },
+    "Yaounde": { "pays": "CM", "t_min": 21, "t_max": 30, "humidite": 81, "source": "weather-and-climate.com" }
+  }
+}
