@@ -18,6 +18,3 @@ Hypothèse de volume : 400 ruches × 96 mesures/jour = **38 400 mesures/jour**, 
 - **MongoDB** : ce qui est volumineux ou à structure variable (mesures, inspections, historique des alertes).
 - **Redis** : jamais source de vérité. Il sert au cache, aux sessions, aux compteurs et à la diffusion.
 
-## Défense orale (30 secondes)
-
-« Le cœur relationnel reste dans PostgreSQL, car utilisateurs, sites, ruches et récoltes sont liés et doivent rester cohérents. MongoDB reçoit ce qui est volumineux ou variable : 38 400 mesures par jour et des inspections imbriquées saisies hors connexion. Redis accélère et diffuse, mais n'est jamais la source de vérité. »
